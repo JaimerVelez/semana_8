@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-
+//Realizado por Dilan Alvarez
 const Color _customColor = Color(0xFF49146F);
 
 const List<Color> _colorThemes = [
