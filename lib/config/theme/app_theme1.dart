@@ -1,3 +1,4 @@
+//Realizado por Jaimer Velez
 import 'package:flutter/material.dart';
 
 const Color _customColor = Color(0xFF49146F);
@@ -12,10 +13,10 @@ const List<Color> _colorThemes = [
   Colors.pink,
 ];
 
-class AppTheme {
+class AppTheme1 {
   final int selectedColor;
 
-  AppTheme({this.selectedColor = 0})
+  AppTheme1({this.selectedColor = 0})
       : assert(
           selectedColor >= 0 && selectedColor <= _colorThemes.length - 1,
           'Seleccionar colores entre 0 y ${_colorThemes.length - 1}',
