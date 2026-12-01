@@ -1,4 +1,5 @@
-import flutter pub get'package:flutter/material.dart';
+//Realizado por Melani Toapanta 
+import 'package:flutter/material.dart';
 
 const Color _customColor = Color(0xFF49146F);
 
